@@ -220,3 +220,6 @@ data/
 data/*mp4
 data/*mp3
 data/*wav
+
+# Mac Specific Formatting Files
+.DS_Store
