@@ -135,15 +135,15 @@ def cross_correlate_wavs(
     return lags_seconds, coeffs, fig
 
 
-if __name__ == "__main__":
+# if __name__ == "__main__":
 
-    if len(sys.argv) < 3:
-        print("Usage: python find_transitions.py fileA.wav fileB.wav [max_lag_seconds]")
-        sys.exit(1)
+#     if len(sys.argv) < 3:
+#         print("Usage: python find_transitions.py fileA.wav fileB.wav [max_lag_seconds]")
+#         sys.exit(1)
 
-    file_a = sys.argv[1]
-    file_b = sys.argv[2]
-    max_lag = float(sys.argv[3]) if len(sys.argv) >= 4 else None
+#     file_a = sys.argv[1]
+#     file_b = sys.argv[2]
+#     max_lag = float(sys.argv[3]) if len(sys.argv) >= 4 else None
 
-    lags_s, coeffs, fig = cross_correlate_wavs(file_a, file_b, max_lag_seconds=max_lag, show_plot=True)
-    # lags_s and coeffs are available for further processing
+#     lags_s, coeffs, fig = cross_correlate_wavs(file_a, file_b, max_lag_seconds=max_lag, show_plot=True)
+#     # lags_s and coeffs are available for further processing

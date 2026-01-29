@@ -61,6 +61,9 @@ def main():
         noverlap=None
     )
 
+    lags_s, coeffs, fig = cross_correlate_wavs(file_a, file_b, max_lag_seconds=max_lag, show_plot=True)
+
+
 
 if __name__ == "__main__":
     main()
